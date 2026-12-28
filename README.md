@@ -1,3 +1,7 @@
 <p align="center">
-  <img src="https://file.garden/aPvAQU9PkXWKuMWE/image%20(2)%20(1).png" alt="divider" width=500/>
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/image%20(2)%20(1).png" alt="decor" width=500/>
+</p>
+
+<p align="center">
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_eb21f9c159076067629df8c384bd3c98_0b5a40f4_1280.png" alt="divider" width=600/>
 </p>
